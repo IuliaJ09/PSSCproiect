@@ -1,0 +1,16 @@
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\bin\Debug\net8.0\Example.Events.ServiceBus.deps.json
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\bin\Debug\net8.0\Example.Events.ServiceBus.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\bin\Debug\net8.0\Example.Events.ServiceBus.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\bin\Debug\net8.0\Example.Events.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\bin\Debug\net8.0\Example.Events.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.csproj.AssemblyReference.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.AssemblyInfoInputs.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.AssemblyInfo.cs
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.csproj.CoreCompileInputs.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.sourcelink.json
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example..E14845A3.Up2Date
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\refint\Example.Events.ServiceBus.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\Example.Events.ServiceBus.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Events.ServiceBus\obj\Debug\net8.0\ref\Example.Events.ServiceBus.dll

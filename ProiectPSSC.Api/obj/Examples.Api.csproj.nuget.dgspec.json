@@ -1,0 +1,435 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Api\\Examples.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Api\\Examples.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Api\\Examples.Api.csproj",
+        "projectName": "Examples.Api",
+        "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Api\\Examples.Api.csproj",
+        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Data\\Examples.Data.csproj": {
+                "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Data\\Examples.Data.csproj"
+              },
+              "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Dto\\Example.Dto.csproj": {
+                "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Dto\\Example.Dto.csproj"
+              },
+              "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events.ServiceBus\\Example.Events.ServiceBus.csproj": {
+                "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events.ServiceBus\\Example.Events.ServiceBus.csproj"
+              },
+              "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj": {
+                "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Azure": {
+              "target": "Package",
+              "version": "[1.7.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.7.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Data\\Examples.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Data\\Examples.Data.csproj",
+        "projectName": "Examples.Data",
+        "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Data\\Examples.Data.csproj",
+        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj": {
+                "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.35, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.1.5, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Dto\\Example.Dto.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Dto\\Example.Dto.csproj",
+        "projectName": "Example.Dto",
+        "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Dto\\Example.Dto.csproj",
+        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Dto\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events.ServiceBus\\Example.Events.ServiceBus.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events.ServiceBus\\Example.Events.ServiceBus.csproj",
+        "projectName": "Example.Events.ServiceBus",
+        "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events.ServiceBus\\Example.Events.ServiceBus.csproj",
+        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events.ServiceBus\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events\\Example.Events.csproj": {
+                "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events\\Example.Events.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Azure.Messaging.ServiceBus": {
+              "target": "Package",
+              "version": "[7.5.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events\\Example.Events.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events\\Example.Events.csproj",
+        "projectName": "Example.Events",
+        "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events\\Example.Events.csproj",
+        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Example.Events\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "CloudNative.CloudEvents.SystemTextJson": {
+              "target": "Package",
+              "version": "[2.1.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj",
+        "projectName": "Examples.Domain",
+        "projectPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\Examples.Domain.csproj",
+        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\paul\\RiderProjects\\lab2\\Laborator-PSSC\\Lucrarea-09\\Exemple\\Exemple.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

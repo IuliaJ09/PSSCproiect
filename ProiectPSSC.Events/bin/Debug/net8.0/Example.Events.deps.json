@@ -1,0 +1,79 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Example.Events/1.0.0": {
+        "dependencies": {
+          "CloudNative.CloudEvents.SystemTextJson": "2.1.1"
+        },
+        "runtime": {
+          "Example.Events.dll": {}
+        }
+      },
+      "CloudNative.CloudEvents/2.1.1": {
+        "dependencies": {
+          "System.Memory": "4.5.4"
+        },
+        "runtime": {
+          "lib/netstandard2.1/CloudNative.CloudEvents.dll": {
+            "assemblyVersion": "2.1.1.0",
+            "fileVersion": "2.1.1.0"
+          }
+        }
+      },
+      "CloudNative.CloudEvents.SystemTextJson/2.1.1": {
+        "dependencies": {
+          "CloudNative.CloudEvents": "2.1.1",
+          "System.Text.Json": "5.0.2"
+        },
+        "runtime": {
+          "lib/netstandard2.1/CloudNative.CloudEvents.SystemTextJson.dll": {
+            "assemblyVersion": "2.1.1.0",
+            "fileVersion": "2.1.1.0"
+          }
+        }
+      },
+      "System.Memory/4.5.4": {},
+      "System.Text.Json/5.0.2": {}
+    }
+  },
+  "libraries": {
+    "Example.Events/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CloudNative.CloudEvents/2.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ih1d9HEkCfYyMhHvwHXeoLzCZBOyF1WIwwrN4pPPsMR69NXQXtdAqFu7SSanx7POg7RZSF+gxKOYMHU3/K+tEA==",
+      "path": "cloudnative.cloudevents/2.1.1",
+      "hashPath": "cloudnative.cloudevents.2.1.1.nupkg.sha512"
+    },
+    "CloudNative.CloudEvents.SystemTextJson/2.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dEouenAv1m70xxfqOi3fx8hzBwRW18OlfyN7bk+aQD86AMj+Ksi/g1KzmFWBgw8QW7E8Hf8ltdRusFXH1eFNVw==",
+      "path": "cloudnative.cloudevents.systemtextjson/2.1.1",
+      "hashPath": "cloudnative.cloudevents.systemtextjson.2.1.1.nupkg.sha512"
+    },
+    "System.Memory/4.5.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1MbJTHS1lZ4bS4FmsJjnuGJOu88ZzTT2rLvrhW7Ygic+pC0NWA+3hgAen0HRdsocuQXCkUTdFn9yHJJhsijDXw==",
+      "path": "system.memory/4.5.4",
+      "hashPath": "system.memory.4.5.4.nupkg.sha512"
+    },
+    "System.Text.Json/5.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-I47dVIGiV6SfAyppphxqupertT/5oZkYLDCX6vC3HpOI4ZLjyoKAreUoem2ie6G0RbRuFrlqz/PcTQjfb2DOfQ==",
+      "path": "system.text.json/5.0.2",
+      "hashPath": "system.text.json.5.0.2.nupkg.sha512"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\bin\Debug\net8.0\Examples.Domain.deps.json
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\bin\Debug\net8.0\Examples.Domain.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\bin\Debug\net8.0\Examples.Domain.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.csproj.AssemblyReference.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.AssemblyInfoInputs.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.AssemblyInfo.cs
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.csproj.CoreCompileInputs.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.sourcelink.json
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\refint\Examples.Domain.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\Examples.Domain.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Exemple.Domain\obj\Debug\net8.0\ref\Examples.Domain.dll

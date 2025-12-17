@@ -1,0 +1,12 @@
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\bin\Debug\net8.0\Example.Dto.deps.json
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\bin\Debug\net8.0\Example.Dto.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\bin\Debug\net8.0\Example.Dto.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.AssemblyInfoInputs.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.AssemblyInfo.cs
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.csproj.CoreCompileInputs.cache
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.sourcelink.json
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\refint\Example.Dto.dll
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\Example.Dto.pdb
+C:\Users\paul\RiderProjects\lab2\Laborator-PSSC\Lucrarea-09\Exemple\Example.Dto\obj\Debug\net8.0\ref\Example.Dto.dll

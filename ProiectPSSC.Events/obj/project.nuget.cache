@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "fO55Kss0PM4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\paul\\Desktop\\git\\PSSCproiect\\ProiectPSSC.Events\\ProiectPSSC.Events.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paul\\.nuget\\packages\\cloudnative.cloudevents\\2.1.1\\cloudnative.cloudevents.2.1.1.nupkg.sha512",
+    "C:\\Users\\paul\\.nuget\\packages\\cloudnative.cloudevents.systemtextjson\\2.1.1\\cloudnative.cloudevents.systemtextjson.2.1.1.nupkg.sha512",
+    "C:\\Users\\paul\\.nuget\\packages\\system.memory\\4.5.4\\system.memory.4.5.4.nupkg.sha512",
+    "C:\\Users\\paul\\.nuget\\packages\\system.text.json\\5.0.2\\system.text.json.5.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
