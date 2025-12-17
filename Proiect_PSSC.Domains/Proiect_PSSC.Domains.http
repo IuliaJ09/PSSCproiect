@@ -1,0 +1,6 @@
+@Proiect_PSSC.Domains_HostAddress = http://localhost:5242
+
+GET {{Proiect_PSSC.Domains_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
