@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProiectPSSC.Events")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f62eaed6aa2a6b26b801608fa83b07eb77bd65e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4356fed60bf8051e507365625c94e42746ec19c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProiectPSSC.Events")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProiectPSSC.Events")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

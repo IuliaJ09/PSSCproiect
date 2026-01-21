@@ -42,21 +42,21 @@ namespace ProiectPSSC.Api.Controllers
       return response;
     }
 
-    private Task<IActionResult> PublishOrderEvent(OrderProcessedSucceededEvent successEvent)
+    private async Task<IActionResult> PublishOrderEvent(OrderProcessedSucceededEvent successEvent)
     {
-      // Service Bus disabled for testing - uncomment below to enable event publishing
-      /*
-      await eventSender.SendAsync("orders", new Example.Dto.Events.OrderProcessedEvent()
-      {
-        OrderName = successEvent.OrderName,
-        OrderId = successEvent.OrderId,
-        PlacementDate = successEvent.PlacementDate,
-        InvoiceDate = successEvent.InvoiceDate,
-        ShipmentDate = successEvent.ShipmentDate
-      });
-      */
+      await eventSender.SendAsync(
+        "orders",
+        new ProiectPSSC.Dto.Events.OrderProcessedEvent
+        {
+          OrderName = successEvent.OrderName,
+          OrderId = successEvent.OrderId,
+          PlacementDate = successEvent.PlacementDate,
+          InvoiceDate = successEvent.InvoiceDate,
+          ShipmentDate = successEvent.ShipmentDate
+        }
+      );
 
-      return Task.FromResult<IActionResult>(Ok(new
+      return Ok(new
       {
         message = "Order processed successfully",
         orderName = successEvent.OrderName,
@@ -64,7 +64,8 @@ namespace ProiectPSSC.Api.Controllers
         placementDate = successEvent.PlacementDate,
         invoiceDate = successEvent.InvoiceDate,
         shipmentDate = successEvent.ShipmentDate
-      }));
+      });
     }
+
   }
 }

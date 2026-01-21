@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\paul\\Desktop\\git\\PSSCproiect\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj": {}
+    "C:\\Users\\Iulia\\RiderProjects\\Proiect_PSSC\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\paul\\Desktop\\git\\PSSCproiect\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj": {
+    "C:\\Users\\Iulia\\RiderProjects\\Proiect_PSSC\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\paul\\Desktop\\git\\PSSCproiect\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Iulia\\RiderProjects\\Proiect_PSSC\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj",
         "projectName": "ProiectPSSC.Domain",
-        "projectPath": "C:\\Users\\paul\\Desktop\\git\\PSSCproiect\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj",
-        "packagesPath": "C:\\Users\\paul\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\paul\\Desktop\\git\\PSSCproiect\\ProiectPSSC.Domain\\obj\\",
+        "projectPath": "C:\\Users\\Iulia\\RiderProjects\\Proiect_PSSC\\ProiectPSSC.Domain\\ProiectPSSC.Domain.csproj",
+        "packagesPath": "C:\\Users\\Iulia\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Iulia\\RiderProjects\\Proiect_PSSC\\ProiectPSSC.Domain\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\paul\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Iulia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -39,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -66,7 +72,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\paul\\.dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
